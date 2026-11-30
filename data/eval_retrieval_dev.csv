@@ -1,0 +1,21 @@
+﻿query,expected_passage
+نسيت أرمي الجمرات اليوم وش الحكم؟,rami_forgotten
+اذا فاتني الرمي في وقته هل علي شي؟,rami_forgotten
+هل طواف الوداع واجب؟,tawaf_wada
+رجعت لبلدي وما طفت طواف الوداع وش أسوي؟,tawaf_wada
+وش الممنوعات على المحرم؟,ihram_rules
+هل يجوز اتطيب وانا محرم؟,ihram_rules
+جاتني الدورة وانا في الحج هل اكمل المناسك؟,women_hajj
+المرأة الحائض هل تطوف بالبيت؟,women_hajj
+ابغى احج عن امي الكبيرة في السن,proxy_hajj
+هل يصح الحج عن شخص مات؟,proxy_hajj
+متى يبدأ وقت الوقوف بعرفة؟,arafah_timing
+لو وصلت عرفة متأخر بعد الفجر هل يفوتني الحج؟,arafah_timing
+هل المبيت في مزدلفة واجب؟,muzdalifah
+متى نطلع من مزدلفة للضعفة؟,muzdalifah
+وش حكم الهدي على المتمتع؟,hady_sacrifice
+متى اذبح الهدي؟,hady_sacrifice
+بأي ترتيب ارمي الجمرات الثلاث؟,jamarat_order
+كم حصاة لكل جمرة؟,jamarat_order
+وش الفرق بين ركن الحج وواجب الحج؟,missed_a_pillar
+لو تركت واجب من الواجبات هل يبطل حجي؟,missed_a_pillar

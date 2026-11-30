@@ -1,0 +1,16 @@
+﻿query,expected_day,input_form
+وش المطلوب مني اليوم ٨,8,Arabic-Indic digits
+انا في يوم التروية ايش اسوي,8,day names
+اليوم الثامن من ذي الحجة وش اسوي,8,ordinal words
+اليوم التاسع وانا في المخيم,9,ordinal words
+بكرة يوم عرفه وش اسوي,9,informal spelling
+ايش اسوي اليوم ١٠,10,Arabic-Indic digits
+اليوم العاشر وش الاعمال,10,ordinal words
+يوم النحر ايش اسوي,10,day names
+وش المطلوب باليوم الحادي عشر,11,ordinal words
+اليوم ١١ وش اسوي,11,Arabic-Indic digits
+اليوم الثاني عشر هل اتعجل,12,ordinal words
+وش اسوي في يوم 12,12,Western digits
+اليوم الثالث عشر,13,ordinal words
+انا في اليوم ١٣ وش اسوي,13,Arabic-Indic digits
+انا اليوم في التاسع,9,ordinal words

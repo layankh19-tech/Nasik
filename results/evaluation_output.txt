@@ -1,0 +1,151 @@
+============================================================
+A) DEV SET - DAY EXTRACTION (20 queries)
+============================================================
+[OK ] expected=8  got=8     | انا في اليوم 8 وش اسوي
+[OK ] expected=9  got=9     | وش اسوي يوم 9
+[OK ] expected=10 got=10    | اليوم 10 ايش اسوي
+[OK ] expected=11 got=11    | انا في يوم 11
+[OK ] expected=12 got=12    | اليوم 12 وش المطلوب
+[OK ] expected=13 got=13    | اليوم 13 ايش اسوي
+[OK ] expected=9  got=9     | اليوم ٩ وش أسوي
+[OK ] expected=10 got=10    | انا في يوم ١٠
+[OK ] expected=12 got=12    | اليوم ١٢ وش اسوي
+[OK ] expected=8  got=8     | اليوم الثامن وش اسوي
+[OK ] expected=9  got=9     | انا في اليوم التاسع
+[OK ] expected=10 got=10    | اليوم العاشر ايش اسوي
+[OK ] expected=11 got=11    | اليوم الحادي عشر وش اسوي
+[OK ] expected=12 got=12    | اليوم الثاني عشر
+[OK ] expected=13 got=13    | اليوم الثالث عشر ايش اسوي
+[OK ] expected=8  got=8     | اليوم يوم التروية وش اسوي
+[OK ] expected=9  got=9     | اليوم يوم عرفة
+[OK ] expected=10 got=10    | وش اسوي يوم النحر
+[OK ] expected=9  got=9     | اليوم يوم عرفه
+[OK ] expected=9  got=9     | وش اسوي اليوم تاسع
+
+Day-extraction accuracy: 20/20 = 100.0%
+   - western digits        : 6/6
+   - Arabic-Indic digits   : 3/3
+   - ordinal words         : 6/6
+   - day names             : 3/3
+   - informal spelling     : 2/2
+
+============================================================
+B) DEV SET - RETRIEVAL (20 queries)
+============================================================
+[OK ] top1=Y hit3=Y s=0.39       exp=rami_forgotten   | نسيت أرمي الجمرات اليوم وش الحكم؟
+[OK ] top1=Y hit3=Y s=0.42       exp=rami_forgotten   | اذا فاتني الرمي في وقته هل علي شي؟
+[OK ] top1=Y hit3=Y s=0.30       exp=tawaf_wada       | هل طواف الوداع واجب؟
+[OK ] top1=Y hit3=Y s=0.32       exp=tawaf_wada       | رجعت لبلدي وما طفت طواف الوداع وش أسوي؟
+[---] top1=Y hit3=Y s=0.28       exp=ihram_rules      | وش الممنوعات على المحرم؟
+[---] top1=Y hit3=Y s=0.15       exp=ihram_rules      | هل يجوز اتطيب وانا محرم؟
+[---] top1=Y hit3=Y s=0.24       exp=women_hajj       | جاتني الدورة وانا في الحج هل اكمل المناسك؟
+[OK ] top1=Y hit3=Y s=0.40       exp=women_hajj       | المرأة الحائض هل تطوف بالبيت؟
+[OK ] top1=Y hit3=Y s=0.31       exp=proxy_hajj       | ابغى احج عن امي الكبيرة في السن
+[OK ] top1=Y hit3=Y s=0.33       exp=proxy_hajj       | هل يصح الحج عن شخص مات؟
+[OK ] top1=Y hit3=Y s=0.40       exp=arafah_timing    | متى يبدأ وقت الوقوف بعرفة؟
+[OK ] top1=Y hit3=Y s=0.34       exp=arafah_timing    | لو وصلت عرفة متأخر بعد الفجر هل يفوتني الحج؟
+[OK ] top1=Y hit3=Y s=0.33       exp=muzdalifah       | هل المبيت في مزدلفة واجب؟
+[OK ] top1=Y hit3=Y s=0.29       exp=muzdalifah       | متى نطلع من مزدلفة للضعفة؟
+[OK ] top1=Y hit3=Y s=0.40       exp=hady_sacrifice   | وش حكم الهدي على المتمتع؟
+[---] top1=Y hit3=Y s=0.27       exp=hady_sacrifice   | متى اذبح الهدي؟
+[OK ] top1=Y hit3=Y s=0.39       exp=jamarat_order    | بأي ترتيب ارمي الجمرات الثلاث؟
+[---] top1=Y hit3=Y s=0.29       exp=jamarat_order    | كم حصاة لكل جمرة؟
+[OK ] top1=Y hit3=Y s=0.31       exp=missed_a_pillar  | وش الفرق بين ركن الحج وواجب الحج؟
+[ERR] top1=N hit3=Y s=0.31       exp=missed_a_pillar  | لو تركت واجب من الواجبات هل يبطل حجي؟
+
+threshold 0.12: correct 19/20, wrong answer 1/20, no answer 0/20 | precision among answered: 19/20 = 95.0%
+threshold 0.29: correct 14/20, wrong answer 1/20, no answer 5/20 | precision among answered: 14/15 = 93.3%
+Queries wrongly routed to day-lookup: 0/20
+Retrieval-only Top-1 (on 20 queries): 19/20 = 95.0%
+Retrieval-only Hit@3 (on 20 queries): 20/20 = 100.0%
+
+============================================================
+C) HELD-OUT SET - DAY EXTRACTION (15 queries)
+============================================================
+[OK ] expected=8  got=8     | وش المطلوب مني اليوم ٨
+[OK ] expected=8  got=8     | انا في يوم التروية ايش اسوي
+[OK ] expected=8  got=8     | اليوم الثامن من ذي الحجة وش اسوي
+[OK ] expected=9  got=9     | اليوم التاسع وانا في المخيم
+[OK ] expected=9  got=9     | بكرة يوم عرفه وش اسوي
+[OK ] expected=10 got=10    | ايش اسوي اليوم ١٠
+[OK ] expected=10 got=10    | اليوم العاشر وش الاعمال
+[OK ] expected=10 got=10    | يوم النحر ايش اسوي
+[OK ] expected=11 got=11    | وش المطلوب باليوم الحادي عشر
+[OK ] expected=11 got=11    | اليوم ١١ وش اسوي
+[OK ] expected=12 got=12    | اليوم الثاني عشر هل اتعجل
+[OK ] expected=12 got=12    | وش اسوي في يوم 12
+[OK ] expected=13 got=13    | اليوم الثالث عشر
+[OK ] expected=13 got=13    | انا في اليوم ١٣ وش اسوي
+[OK ] expected=9  got=9     | انا اليوم في التاسع
+
+Day-extraction accuracy: 15/15 = 100.0%
+   - Arabic-Indic digits   : 4/4
+   - day names             : 2/2
+   - ordinal words         : 7/7
+   - informal spelling     : 1/1
+   - Western digits        : 1/1
+
+============================================================
+D) HELD-OUT SET - QUERIES WITHOUT A HAJJ DAY (3 queries)
+============================================================
+[OK ] extracted=None  | هل معرفة احكام الحج شرط؟
+[OK ] extracted=None  | الساعة التاسعة صباحا وين اقابلكم؟
+[OK ] extracted=None  | كم الوقت بين عرفة ومزدلفة؟
+
+False day detections: 0/3
+
+============================================================
+E) HELD-OUT SET - RETRIEVAL (10 queries)
+============================================================
+[OK ] top1=Y hit3=Y s=0.40       exp=rami_forgotten   | ما رميت الجمرات في وقتها وش اسوي
+[---] top1=Y hit3=Y s=0.26       exp=tawaf_wada       | هل اطوف طواف الوداع قبل ما اسافر
+[---] top1=Y hit3=Y s=0.25       exp=ihram_rules      | وش اللي ما اقدر اسويه وانا لابس الاحرام
+[---] top1=N hit3=N s=0.20       exp=women_hajj       | المراة اذا جاها الحيض وهي حاجة تكمل حجها؟
+[---] top1=Y hit3=Y s=0.22       exp=proxy_hajj       | ابي احج بدل ابوي الكبير
+[OK ] top1=Y hit3=Y s=0.38       exp=arafah_timing    | متى ينتهي وقت الوقوف بعرفة
+[OK ] top1=Y hit3=Y s=0.29       exp=muzdalifah       | وين نبيت بعد ما ننزل من عرفة؟
+[OK ] top1=Y hit3=Y s=0.33       exp=hady_sacrifice   | هل الهدي واجب علي لو حجيت متمتع؟
+[OK ] top1=Y hit3=Y s=0.30       exp=jamarat_order    | من اي جمرة ابدأ الرمي؟
+[---] top1=Y hit3=Y s=0.26       exp=missed_a_pillar  | الفرق بين ركن الحج وواجباته
+
+threshold 0.12: correct 9/10, wrong answer 1/10, no answer 0/10 | precision among answered: 9/10 = 90.0%
+threshold 0.29: correct 5/10, wrong answer 0/10, no answer 5/10 | precision among answered: 5/5 = 100.0%
+Queries wrongly routed to day-lookup: 0/10
+Retrieval-only Top-1 (on 10 queries): 9/10 = 90.0%
+Retrieval-only Hit@3 (on 10 queries): 9/10 = 90.0%
+
+============================================================
+F) DEV SET - OUT-OF-DOMAIN QUERIES (13 queries; used to choose the threshold)
+============================================================
+[OK ] no answer s=0.24 | كم سعر الذهب اليوم
+[OK ] no answer s=0.18 | مين فاز بمباراة الهلال امس
+[OK ] no answer s=0.09 | كيف اسوي كبسة
+[OK ] no answer s=0.28 | وش الطقس بكرة في الرياض
+[OK ] no answer s=0.00 | hello how are you
+[OK ] no answer s=0.00 | asdkjh qwe
+[OK ] no answer s=0.14 | ابغى اشتري جوال جديد
+[OK ] no answer s=0.17 | من هو رئيس امريكا
+[OK ] no answer s=0.17 | كيف اذاكر للاختبار
+[OK ] no answer s=0.15 | وين اقرب مطعم
+[OK ] no answer s=0.25 | كيف اؤدي العمرة
+[OK ] no answer s=0.23 | متى يبدأ موسم الحج
+[OK ] no answer s=0.23 | كم يبعد مسجد نمرة عن مزدلفة
+threshold 0.12: out-of-domain queries rejected 3/13 = 23.1%
+threshold 0.29: out-of-domain queries rejected 13/13 = 100.0%
+
+============================================================
+G) HELD-OUT SET - OUT-OF-DOMAIN QUERIES (10 queries)
+============================================================
+[OK ] no answer s=0.16 | كم عمر الشمس
+[OK ] no answer s=0.14 | وش احسن لابتوب للبرمجة
+[OK ] no answer s=0.13 | كم عدد سكان مصر
+[OK ] no answer s=0.15 | شلون اسوي قهوة عربية
+[OK ] no answer s=0.13 | ما هي عاصمة فرنسا
+[OK ] no answer s=0.20 | متى بداية الدوري السعودي
+[OK ] no answer s=0.00 | xyz 123
+[OK ] no answer s=0.21 | كم تكلفة رحلة الحج
+[OK ] no answer s=0.20 | وش افضل وقت للعمرة
+[OK ] no answer s=0.21 | وين اقرب مستشفى في منى
+threshold 0.12: out-of-domain queries rejected 1/10 = 10.0%
+threshold 0.29: out-of-domain queries rejected 10/10 = 100.0%
+

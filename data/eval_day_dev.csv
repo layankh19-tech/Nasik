@@ -1,0 +1,21 @@
+﻿query,expected_day,input_form
+انا في اليوم 8 وش اسوي,8,western digits
+وش اسوي يوم 9,9,western digits
+اليوم 10 ايش اسوي,10,western digits
+انا في يوم 11,11,western digits
+اليوم 12 وش المطلوب,12,western digits
+اليوم 13 ايش اسوي,13,western digits
+اليوم ٩ وش أسوي,9,Arabic-Indic digits
+انا في يوم ١٠,10,Arabic-Indic digits
+اليوم ١٢ وش اسوي,12,Arabic-Indic digits
+اليوم الثامن وش اسوي,8,ordinal words
+انا في اليوم التاسع,9,ordinal words
+اليوم العاشر ايش اسوي,10,ordinal words
+اليوم الحادي عشر وش اسوي,11,ordinal words
+اليوم الثاني عشر,12,ordinal words
+اليوم الثالث عشر ايش اسوي,13,ordinal words
+اليوم يوم التروية وش اسوي,8,day names
+اليوم يوم عرفة,9,day names
+وش اسوي يوم النحر,10,day names
+اليوم يوم عرفه,9,informal spelling
+وش اسوي اليوم تاسع,9,informal spelling

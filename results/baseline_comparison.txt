@@ -1,0 +1,10 @@
+========================================================================
+Baseline: word TF-IDF
+  threshold = 0.42 (highest dev out-of-domain score = 0.418)
+  [ dev] Top-1 75.0% | Hit@3 90.0% | correct 1/20, wrong 0/20, no-answer 19/20 | precision 100.0% | OOD rejected 13/13
+  [held] Top-1 60.0% | Hit@3 70.0% | correct 0/10, wrong 0/10, no-answer 10/10 | precision nan% | OOD rejected 10/10
+========================================================================
+Nasik: char n-gram TF-IDF (2-4)
+  threshold = 0.29 (highest dev out-of-domain score = 0.285)
+  [ dev] Top-1 95.0% | Hit@3 100.0% | correct 14/20, wrong 1/20, no-answer 5/20 | precision 93.3% | OOD rejected 13/13
+  [held] Top-1 90.0% | Hit@3 90.0% | correct 5/10, wrong 0/10, no-answer 5/10 | precision 100.0% | OOD rejected 10/10
