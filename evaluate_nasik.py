@@ -99,7 +99,7 @@ HELD_DAY_TESTS = [
     ("وش المطلوب باليوم الحادي عشر", 11, "ordinal words"),
     ("اليوم ١١ وش اسوي", 11, "Arabic-Indic digits"),
     ("اليوم الثاني عشر هل اتعجل", 12, "ordinal words"),
-    ("وش اسوي في يوم 12", 12, "Western digits"),
+    ("وش اسوي في يوم 12", 12, "western digits"),
     ("اليوم الثالث عشر", 13, "ordinal words"),
     ("انا في اليوم ١٣ وش اسوي", 13, "Arabic-Indic digits"),
     ("انا اليوم في التاسع", 9, "ordinal words"),
