@@ -83,7 +83,7 @@ Day-extraction accuracy: 15/15 = 100.0%
    - day names             : 2/2
    - ordinal words         : 7/7
    - informal spelling     : 1/1
-   - Western digits        : 1/1
+   - western digits        : 1/1
 
 ============================================================
 D) HELD-OUT SET - QUERIES WITHOUT A HAJJ DAY (3 queries)
